@@ -1,0 +1,88 @@
+{
+  "contacts": [
+    {
+      "id": "1",
+      "name": "Hanan",
+      "phone": "+92 300 1234567",
+      "relationship": "Co-worker",
+      "usageCount": 4
+    },
+    {
+      "id": "2",
+      "name": "Muhammad",
+      "phone": "+92 321 7654321",
+      "relationship": "Brother",
+      "usageCount": 8
+    },
+    {
+      "id": "3",
+      "name": "Ahmad",
+      "phone": "+92 333 4567890",
+      "relationship": "Friend",
+      "usageCount": 1
+    },
+    {
+      "id": "4",
+      "name": "Ali",
+      "phone": "+92 345 9876543",
+      "relationship": "Classmate",
+      "usageCount": 2
+    },
+    {
+      "id": "5",
+      "name": "Fatima",
+      "phone": "+92 312 3456789",
+      "relationship": "Mother",
+      "usageCount": 5
+    },
+    {
+      "id": "6",
+      "name": "Rayyan",
+      "phone": "+92 315 5556789",
+      "relationship": "Tech Partner",
+      "usageCount": 10
+    }
+  ],
+  "notes": [
+    {
+      "id": "1",
+      "content": "Remember to review PMA interview preparation guide",
+      "timestamp": "2026-07-16T18:00:00.000Z"
+    },
+    {
+      "id": "2",
+      "content": "Submit Flutter project deliverables by Friday",
+      "timestamp": "2026-07-17T08:30:00.000Z"
+    }
+  ],
+  "memories": [
+    {
+      "id": "1",
+      "category": "preference",
+      "key": "preferred_greeting",
+      "value": "Assalamu Alaikum",
+      "lastUpdated": "2026-07-17T09:00:00.000Z"
+    },
+    {
+      "id": "2",
+      "category": "preference",
+      "key": "message_tone",
+      "value": "Polite & Respectful",
+      "lastUpdated": "2026-07-17T09:00:00.000Z"
+    },
+    {
+      "id": "3",
+      "category": "preference",
+      "key": "message_refinement",
+      "value": "true",
+      "lastUpdated": "2026-07-17T09:00:00.000Z"
+    },
+    {
+      "id": "4",
+      "category": "preference",
+      "key": "frequently_used_phrases",
+      "value": "I am currently busy and will talk to you later., Reviewing PMA prep guides., Working on Flutter app.",
+      "lastUpdated": "2026-07-17T09:00:00.000Z"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Tosify (Prototype V1)",
+  "description": "Privacy-first AI Mobile Assistant Simulator with on-device SQLite note keeping and multi-app command execution.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
